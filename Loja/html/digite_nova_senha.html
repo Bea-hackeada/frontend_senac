@@ -6,37 +6,38 @@
     <meta charset="UTF=8">
     <meta nome="viewport" content="widht=device-width, initial-scale=1.0">
     <title>Nova Senha</title>
+    <link rel="stylesheet" href="C:\Users\AULA\OneDrive\Desktop\frontend_senac\Loja\css\digitenovasenha.css">
 </head>
 
 <body>
     <header>
-        <h1>Digite a nova senha</h1>
+            <h1>Digite a nova senha</h1>
     </header>
 
     <main>
+
+        <legend>Por favor insira</legend>
+
          <fieldset>
-            <legend>Por favor digite</legend>
-
-            <div>
-
+            <div class="box">
                 <p>
                     <label for="Nova senha">Nova senha:</label><br>
-                    <input type="password"   id="Nova senha" required><br>
+                    <input type="password"   id="Nova senha" placeholder="Digite a nova senha" required><br>
                 </p>
 
                 <p>
                     <label for="Digite a senha novamente">Digite a senha novamente:</label><br>
-                    <input type="password"   id="Digite aqui" required><br>
+                    <input type="password"   id="Digite aqui" placeholder="Confirme a senha" required><br>
                 </p>
 
                 <p>
-                    <a href="index.html">login</a>
+                    <a href="login.html">login</a>
                 </p>
 
                 <button onclick="window.location.href='login.html'">Enviar</button>
                 
-
             </div>
+            
         </fieldset>    
     </main>
 </body>
